@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<style>
+
+   *{
+      margin: 0;
+      padding: 0;
+      
+   }
+   .flex-conatiner{
+   display: flex;
+       
+   }
+       
+
+   
+   .content{
+       height: 60px;
+       width: 800px;
+       border-bottom: 3px solid orange;
+       background: whitesmoke;
+       margin-left: 150px;
+       display: flex;
+       box-shadow: rgba(3, 102, 214, 0.3) 0px 0px 0px 3px;
+
+   }
+   .rightconatiner{
+      height: 180px;
+      width: 400px;
+     display: flex;
+      margin-right: 10px;
+      margin-top: 20px;
+      margin-left: 20px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;;
+     
+
+   }
+.price-details{
+   margin-top: 20px;
+}
+.total{
+   border: 2px solid orange;
+   margin-top: 30px;
+}
+
+.Additem{
+   height: 500px;
+   width: 400px;
+   margin-left: 50px;
+   margin-top: 20px;
+   
+
+}
+
+
+      .img{
+        height: 200px;
+        width: 200px;
+      }
+      .title {
+        margin-top: 10px;
+        margin-bottom: 10x;
+      }
+
+
+      button{
+        
+        border: none;
+              outline: none;
+              padding: 16px 50px;
+              background: #ff5945;
+              color: #fff;
+              font-size: 15px;
+              cursor: pointer;
+              border-radius: 10px;
+              margin-top: 20px;
+              text-align: center;
+             margin-left: 15px;
+            }
+            .electon{
+               text-decoration: none;
+               color: white;
+            }
+    
+</style>
+<body> 
+
+   
+<div class="navbar">
+    <div class="nav-logo border">
+      <div    class="logo">
+         
+       <a  class="electon" href="index.html"><i  class="fa-brands fa-amazon"></i> </a>
+         
+
+      </div>
+    </div>
+     
+     
+  <div class="nav-address border">
+   <p       class="add-frist"     >Deliver to</p>
+   <div class="add-icon">
+       
+
+      <i class="fa-solid fa-location-dot"></i>
+      <p class="add-second">India</p>
+   </div>
+  </div>
+
+
+  <div class="nav-search border">
+
+    <select  class="seach-select">
+      <option>ALL</option>
+    </select>
+    <input placeholder="search Amazon" class="search-input">
+    <div class="search-icon">
+       <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+
+  </div>
+
+
+
+
+   <div class="nav-singin border">
+                  <p<span> Hello ,sign in</span>
+                    </p>
+                  <p class="nav-second">Account & lists</p>
+
+               </div>
+
+               <div class="nav-return border">
+                  <p><span>Returns</span></p>
+                  <p class="nav-second">& Orders</p>
+
+             </div>
+ 
+<div class="nav-cart border">
+   <i class="fa-solid fa-cart-shopping"></i>
+   
+   Cart
+</div>
+ 
+     </div>
+
+
+
+
+
+
+
+
+
+
+
+     
+
+ <div class="panel">
+   <div class="panel-all">
+       <i class="fa-solid fa-bars"></i>
+   ALL
+   </div>
+ 
+
+  <div class="panel-ops">
+   <p><a class="top"       href="Topoffers.html" >Topoffer's</a></p>
+   <p>Custmoer's Deals</p>
+   <p>Registry</p>
+   <p><a  class =" electon",href="Electonics.html">Elecronices</a></p>
+   <p> Sell</p>
+   
+  </div>
+        
+   <div class="panel-deals">
+      Shop deals in Electronics
+   </div>
+   </div>
+      
+</div>
+
+<div class="flex-conatiner">
+   
+   <div class="content" >
+   <p>Deliver to Manas Prasad ,8352234</p>
+   <br> <br>
+ <p>16,ESIC Hospital near Nanada Nagar ,Indore
+     </p> 
+    </div> 
+
+
+        
+
+
+
+
+
+
+
+      <div class="rightconatiner">
+           
+
+        
+          <hr>
+         <div class="addcart">
+            <h2 class="Cart_total">TOtal Price :🌟🌟🌟</h2>
+            <button class="submit" onclick="checkout()">checkout</button>
+         
+         </div>
+    
+
+
+</div>
+
+
+
+
+</div>
+
+         <!-- <p class="price-details">Price Details</p>
+         <hr>
+          
+         <p class="Cart_total">Total Price:🌟🌟</p>
+         <button id="submit" onclick="checkout()">checkout</button>
+         <button>place Order</button> -->
+     <!-- </div> --> 
+  <!--  -->
+ <h2 class="Additem">ADd item from wishlist
+    <div class="box2">
+
+    </div>
+ </h2>
+
+  <div class="box"></div>
+
+
+
+
+
+
+
+
+<!-- 
+  
+<footer class="footer">
+    <div class="foot-panel">
+      Back to Top
+    </div>
+     <div class="foot-panel2">
+      <ul>
+         <p>Get to Know Us</p>
+         <a>Careers</a>
+         <a>Blog</a>
+          <a>About Amazon</a>
+           <a>Investor Relations</a>
+            <a>Amazon Devices</a>
+             <a>Amazon Science</a>
+      </ul>
+
+
+
+
+       <ul>
+         <p>Connect with Us</p>
+          <a>Facebook</a>
+          <a>Twitter</a>
+          <a >Instagram</a>
+
+         
+      </ul>
+       <ul>
+         <p>Make Money with Us</p>
+         <a >Sell under Amazon Accelerator</a>
+         <a>Protect and Build Your Brand</a>
+          <a>Amazon Global Selling</a>
+           <a>Supply to Amazon</a>
+            <a>Become an Affiliate</a>
+             <a>Fulfilment by Amazon</a>
+             <a>Advertise Your Products</a>
+             <a ></a>
+      </ul>
+       <ul>
+         <p>Let Us Help You
+<a>Your Account</a>
+<a>Returns Centre</a>
+<a >Recalls and Product Safety Alerts</a>
+<a>100% Purchase Protection</a>
+   <a>100% Purchase Protection
+</a> 
+<a>Help</a>
+      </ul>
+
+
+
+   </div>
+     <div class="foot-panle3">
+       <div class="logo"></div>
+     </div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+</footer> -->
+
+
+
+
+<footer class="footer">
+    <div class="foot-panel">
+      Back to Top
+    </div>
+     <div class="foot-panel2">
+      <ul>
+         <p>Get to Know Us</p>
+         <a>Careers</a>
+         <a>Blog</a>
+          <a>About Amazon</a>
+           <a>Investor Relations</a>
+            <a>Amazon Devices</a>
+             <a>Amazon Science</a>
+      </ul>
+
+
+
+
+       <ul>
+         <p>Connect with Us</p>
+          <a>Facebook</a>
+          <a>Twitter</a>
+          <a >Instagram</a>
+
+         
+      </ul>
+       <ul>
+         <p>Make Money with Us</p>
+         <a >Sell under Amazon Accelerator</a>
+         <a>Protect and Build Your Brand</a>
+          <a>Amazon Global Selling</a>
+           <a>Supply to Amazon</a>
+            <a>Become an Affiliate</a>
+             <a>Fulfilment by Amazon</a>
+             <a>Advertise Your Products</a>
+             <a ></a>
+      </ul>
+       <ul>
+         <p>Let Us Help You
+<a>Your Account</a>
+<a>Returns Centre</a>
+<a >Recalls and Product Safety Alerts</a>
+<a>100% Purchase Protection</a>
+   <a>100% Purchase Protection
+</a> 
+<a>Help</a>
+      </ul>
+
+
+
+   </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <div class="foot-panle3">
+       <div class="logo">
+         <i class="fa-brands fa-amazon"></i>
+         <button class="btn"> 
+            <i class="fa-light fa-globe"></i>English</button>
+         <button class="btn"> India</button>
+
+       </div>
+
+     </div>
+     <div class="foot-panel4">
+      <div class="pages">
+
+         <a>Condition of USe</a>
+         <a >Privacy Notice</a>
+         <a >Your Ads Privacy Choices</a>
+      </div>
+      <div class="copyright"> © 1996-2025, Amazon.com, Inc. or its affiliates</div>
+     </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</footer>
+
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+    <script src="addtocat.js"></script>
+</body>
+</html>
